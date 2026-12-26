@@ -1,0 +1,1 @@
+"""Aplikasi desktop pembelajaran Gramedia."""
