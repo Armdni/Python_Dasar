@@ -1,3 +1,0 @@
-# Aplikasi menggunakan Tkinter dan SQLite bawaan Python.
-# Pillow bersifat opsional untuk menampilkan gambar produk.
-Pillow>=10.0.0
