@@ -1,0 +1,10 @@
+"""Klinika - titik masuk aplikasi desktop manajemen klinik."""
+import os
+import sys
+
+sys.path.insert(0, os.path.dirname(os.path.abspath(__file__)))
+
+from klinika.ui.app import run
+
+if __name__ == "__main__":
+    run()
